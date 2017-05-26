@@ -22,7 +22,7 @@ public class HesapMakinesiServiceLocator extends org.apache.axis.client.Service 
     }
 
     // Use to get a proxy class for HesapMakinesi
-    private java.lang.String HesapMakinesi_address = "http://localhost:8080/HesapMakinesi/services/HesapMakinesi";
+    private java.lang.String HesapMakinesi_address = "http://localhost:8083/HesapMakinesi/services/HesapMakinesi";
 
     public java.lang.String getHesapMakinesiAddress() {
         return HesapMakinesi_address;
