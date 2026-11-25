@@ -1,0 +1,20 @@
+# Maven / Eclipse derleme çıktısı
+target/
+build/
+*.class
+*.war
+
+# IDE
+.classpath
+.project
+.settings/
+Servers/
+.metadata/
+.idea/
+*.iml
+.vscode/
+
+# Diğer
+*.log
+.DS_Store
+Thumbs.db
