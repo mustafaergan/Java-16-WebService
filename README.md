@@ -23,7 +23,7 @@ Her klasör ayrı bir Eclipse "Dynamic Web Project"tir.
 
 - Java 8
 - SOAP: Apache Axis 1.x (jar dosyaları her projenin `WebContent/WEB-INF/lib` klasöründe)
-- REST: Jersey 1.8 (`jersey-server`, `jersey-json`), Gson 2.8.0, Maven ile
+- REST: Jersey 1.8 (`jersey-server`, `jersey-json`), Gson 2.8.9, Maven ile
 - Apache Tomcat 9
 
 ## Çalıştırma
